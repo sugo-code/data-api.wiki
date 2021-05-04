@@ -51,7 +51,7 @@ Headers:
 
 ## POST /area/:id/silo/:id/parameters
 * Permission: create 
-* Response Body:
+* Request Body:
 ```
 { 
  type: String (temperature, humidity, pressure, capacity)
@@ -61,7 +61,7 @@ Headers:
 
 ## PUT /area/:id/silo/:id/thresholds
 * Permission: update
-* Response Body:
+* Request Body:
 ```
 [
  { 
