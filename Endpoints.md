@@ -49,6 +49,20 @@ Headers:
 ]
 ```
 
+## GET /area/:id/silo/:id/history
+* Permission: read 
+* Response Body:
+```
+[
+ { 
+  date: ISODate
+  average_temperature: Double
+  average_humidity: Double
+  average_pressure: Double
+ }
+]
+```
+
 ## POST /area/:id/silo/:id/parameters
 * Permission: create 
 * Request Body:
