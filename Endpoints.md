@@ -1,0 +1,73 @@
+# Endpoints
+
+## Authentication and roles
+Authentication is managed with a custom header, which will be supplied by the api gateway
+
+Headers:
+* X-Auth-Permissions: String (each permission separated by ,)
+
+## GET /areas
+* Permission: read 
+* Response Body:
+```
+{ 
+ areas: [String] 
+}
+```
+
+## GET /area/:id
+* Permission: read 
+* Response Body:
+```
+{ 
+ silos: [String] 
+}
+```
+
+## GET /area/:id/silo/:id/tresholds
+* Permission: read 
+* Response Body:
+```
+[
+ { 
+  type: String (temperature, humidity, pressure, capacity)
+  maximum: Double
+  minimum: Double
+ }
+]
+```
+
+## GET /area/:id/silo/:id/parameters
+* Permission: read 
+* Response Body:
+```
+[
+ { 
+  type: String (temperature, humidity, pressure, capacity)
+  value: Double
+ }
+]
+```
+
+## POST /area/:id/silo/:id/parameters
+* Permission: create 
+* Response Body:
+```
+{ 
+ type: String (temperature, humidity, pressure, capacity)
+ value: Double
+}
+```
+
+## PUT /area/:id/silo/:id/thresholds
+* Permission: update
+* Response Body:
+```
+[
+ { 
+  type: String (temperature, humidity, pressure, capacity)
+  maximum: Double
+  minimum: Double
+ }
+]
+```
