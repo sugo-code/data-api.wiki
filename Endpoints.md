@@ -56,7 +56,6 @@ Headers:
 { 
  type: String (temperature, humidity, pressure, capacity)
  value: Double
- active: Boolean (if type == capacity)
 }
 ```
 
