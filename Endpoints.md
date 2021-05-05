@@ -13,6 +13,7 @@ Headers:
 { 
  areas: [
   {
+   id: String
    silos: [String] 
   }
  ]
