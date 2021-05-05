@@ -6,7 +6,7 @@ Authentication is managed with a custom header, which will be supplied by the ap
 Headers:
 * X-Auth-Permissions: String (each permission separated by ,)
 
-## GET /areas
+## GET /
 * Permission: read 
 * Response Body:
 ```
