@@ -11,7 +11,11 @@ Headers:
 * Response Body:
 ```
 { 
- areas: [String] 
+ areas: [
+  {
+   silos: [String] 
+  }
+ ]
 }
 ```
 
