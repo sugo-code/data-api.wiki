@@ -60,10 +60,11 @@ Headers:
 ```
 [
  { 
-  date: ISODate
-  average_temperature: Double
-  average_humidity: Double
-  average_pressure: Double
+  time: ISODate
+  temperature: Double
+  humidity: Double
+  pressure: Double
+  capacity: Double
  }
 ]
 ```
@@ -73,9 +74,10 @@ Headers:
 * Request Body:
 ```
 { 
- type: String (temperature, humidity, pressure, capacity)
- value: Double
- active: Boolean (if type == capacity)
+  temperature: Double
+  humidity: Double
+  pressure: Double
+  capacity: Double
 }
 ```
 
