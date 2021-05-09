@@ -46,12 +46,12 @@ Headers:
 * Permission: read 
 * Response Body:
 ```
-[
- { 
-  type: String (temperature, humidity, pressure, capacity)
-  value: Double
- }
-]
+{ 
+  temperature: Double
+  humidity: Double
+  pressure: Double
+  capacity: Double
+}
 ```
 
 ## GET /area/:id/silo/:id/history
@@ -74,10 +74,9 @@ Headers:
 * Request Body:
 ```
 { 
-  temperature: Double
-  humidity: Double
-  pressure: Double
-  capacity: Double
+  type: String (temperature, humidity, pressure, capacity)
+  value: Double
+  active: Bool (if type == capacity)
 }
 ```
 
